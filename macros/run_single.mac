@@ -1,0 +1,17 @@
+# run_single.mac - one geometry, one energy, small statistics.
+# Good for a quick "does it work" test before running the full sweep.
+# Usage:  ./pERDI_sim macros/run_single.mac
+
+# Build geometry/physics/actions first (with whatever the default config is)
+/run/initialize
+
+# Now pick the geometry and beam energy for this run.
+# (Setting these after /run/initialize is fine - it just triggers a
+#  geometry rebuild / energy update, see DetectorConstruction::SetConfig
+#  and PrimaryGeneratorAction::SetEnergyIndex.)
+/pERDI/geometry/config S0
+/pERDI/gun/energyIndex 0
+
+# 10,000 primaries - fast enough for a sanity check. Raise this toward
+# 1e7 (instructions.md sections 4 & 8) once everything looks correct.
+/run/beamOn 10000

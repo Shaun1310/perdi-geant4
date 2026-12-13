@@ -1,0 +1,5 @@
+config=S60
+calib_config=S0
+trim_edges=0
+mean_diff_mm=10.0579
+std_diff_mm=25.7200

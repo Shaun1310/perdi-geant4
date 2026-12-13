@@ -1,0 +1,14 @@
+mean / std of (predicted - true) in mm, true WEPL 71.5-288.5 mm, no filtering
+shape         your run      pooled x10          thesis
+S600      +1.9 /   9.9    +0.2 /   1.9    +0.2 /   1.5
+S300      +1.9 /  10.2    +0.2 /   1.9    +0.2 /   1.5
+S60       +1.9 /   9.8    +0.1 /   2.4    +0.4 /   2.3
+S30       +2.3 /  11.8    +0.2 /   3.5    +0.3 /   3.1
+S15       +3.2 /  16.2    +0.1 /   4.6    +0.4 /   5.0
+S10       +3.6 /  19.4    -0.0 /   4.6    +0.0 /   6.2
+
+after removing step-edge rows
+shape         your run      pooled x10          thesis
+S30       +2.3 /  11.7    +0.2 /   2.8    +0.6 /   2.5
+S15       +3.4 /  15.9    +0.1 /   2.9    +0.0 /   3.4
+S10       +3.8 /  19.5    +0.1 /   1.7    -1.2 /   2.4

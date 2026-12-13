@@ -1,0 +1,5 @@
+config=S30
+calib_config=S0
+trim_edges=0
+mean_diff_mm=10.1609
+std_diff_mm=26.4267

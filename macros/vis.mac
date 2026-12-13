@@ -1,0 +1,27 @@
+# vis.mac - minimal visualization setup for interactive sessions.
+/run/initialize
+# Loaded automatically by main.cc via /control/execute macros/vis.mac.
+
+# Open an OpenGL viewer (falls back automatically if OGL isn't available)
+/vis/open OGL 600x600-0+0
+
+# Draw the geometry
+/vis/drawVolume
+
+# A reasonable default viewpoint (looking slightly off-axis so the beam
+# direction and the wedge/staircase shape are both visible)
+/vis/viewer/set/viewpointVector 1 1 1
+/vis/viewer/set/lightsVector 1 1 1
+
+# Draw trajectories, colored by charge, accumulated across events
+/vis/scene/add/trajectories smooth
+/vis/modeling/trajectories/create/drawByCharge
+/vis/modeling/trajectories/drawByCharge-0/default/setDrawStepPts true
+/vis/modeling/trajectories/select drawByCharge-0
+/vis/scene/endOfEventAction accumulate
+
+# Small axes at the origin for orientation (world center, per instructions.md section 1)
+/vis/scene/add/axes 0 0 0 50 mm
+
+# Print a little run summary in the terminal after each run
+/vis/scene/add/scale
